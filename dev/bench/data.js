@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795587276861,
+  "lastUpdate": 1796197390623,
   "repoUrl": "https://github.com/open-telemetry/opentelemetry-benchmarks",
   "entries": {
     ".NET / S001 (.NET 10.0.11)": [
@@ -1100,6 +1100,36 @@ window.BENCHMARK_DATA = {
             "value": 10.768793604118667,
             "unit": "ns",
             "extra": "runner=oracle-bare-metal-64cpu-1024gb-x86-64-ubuntu-24\ncontainer_os=Ubuntu 26.04.1 LTS\nruntime=rustc 1.100.0 (0ef1bc386 2026-11-09)\ncpu=Intel(R) Xeon(R) Platinum 8358 CPU @ 2.60GHz\nkernel=6.17.0-1018-oracle\nframework=Criterion 0.8.2"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29139614+renovate[bot]@users.noreply.github.com",
+            "name": "renovate[bot]",
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "c4dd27aed1482a44a66d32a418c6e7c7bebfbddb",
+          "message": "Bump Rust to v1.100.1 (#93)",
+          "timestamp": "2026-12-02T09:40:47+02:00",
+          "tree_id": "221686f0423763d3ebb26ec20e0fd018c98f2472",
+          "url": "https://github.com/open-telemetry/opentelemetry-benchmarks/commit/c4dd27aed1482a44a66d32a418c6e7c7bebfbddb"
+        },
+        "date": 1796197389659,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "counter increment",
+            "value": 11.187116971553396,
+            "unit": "ns",
+            "extra": "runner=oracle-bare-metal-64cpu-1024gb-x86-64-ubuntu-24\ncontainer_os=Ubuntu 26.04.1 LTS\nruntime=rustc 1.100.1 (20ddd0171 2026-11-25)\ncpu=Intel(R) Xeon(R) Platinum 8358 CPU @ 2.60GHz\nkernel=6.17.0-1018-oracle\nframework=Criterion 0.8.2"
           }
         ]
       }

@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796799870322,
+  "lastUpdate": 1798445025498,
   "repoUrl": "https://github.com/open-telemetry/opentelemetry-benchmarks",
   "entries": {
     ".NET / S001 (.NET 10.0.11)": [
@@ -1158,6 +1158,36 @@ window.BENCHMARK_DATA = {
           {
             "name": "counter increment",
             "value": 10.308463696903084,
+            "unit": "ns",
+            "extra": "runner=oracle-bare-metal-64cpu-1024gb-x86-64-ubuntu-24\ncontainer_os=Ubuntu 26.04.1 LTS\nruntime=rustc 1.100.1 (20ddd0171 2026-11-25)\ncpu=Intel(R) Xeon(R) Platinum 8358 CPU @ 2.60GHz\nkernel=6.17.0-1018-oracle\nframework=Criterion 0.8.2"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29139614+renovate[bot]@users.noreply.github.com",
+            "name": "renovate[bot]",
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "c108c077ad3d9eb6b3eca3c9d70cbbced9e7f93c",
+          "message": "Lock file maintenance (#102)",
+          "timestamp": "2026-12-28T08:01:13Z",
+          "tree_id": "72e167ffe188a786dac55708a67e5cd60db8b2a7",
+          "url": "https://github.com/open-telemetry/opentelemetry-benchmarks/commit/c108c077ad3d9eb6b3eca3c9d70cbbced9e7f93c"
+        },
+        "date": 1798445024562,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "counter increment",
+            "value": 10.275519228227243,
             "unit": "ns",
             "extra": "runner=oracle-bare-metal-64cpu-1024gb-x86-64-ubuntu-24\ncontainer_os=Ubuntu 26.04.1 LTS\nruntime=rustc 1.100.1 (20ddd0171 2026-11-25)\ncpu=Intel(R) Xeon(R) Platinum 8358 CPU @ 2.60GHz\nkernel=6.17.0-1018-oracle\nframework=Criterion 0.8.2"
           }
